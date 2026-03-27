@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+data/raw/*.csv
+data/processed/*.csv
+outputs/charts/*.png

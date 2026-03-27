@@ -1,0 +1,31 @@
+﻿metric,value
+executive_summary,"YouTube yorumları ve Google Trends verileri birlikte değerlendirildiğinde, altın fiyatlarındaki dalgalanmanın yatırımcı davranışını belirgin biçimde etkilediği görülüyor. Yorumlar, doğrudan iyimserlik ya da kötümserlikten çok; belirsizlik, temkin ve fırsat arayışının birlikte bulunduğu bir karar ortamına işaret ediyor."
+consumer_behavior_impact,"Yorumlar, yatırımcıların tek yönlü bir karar vermekten ziyade temkinli biçimde alım, satım ve bekleme seçenekleri arasında denge kurmaya çalıştığını gösteriyor. Özellikle dalgalı dönemlerde bekleme eğiliminin güçlendiği, buna karşılık fiyat geri çekilmelerinin bir kesim tarafından alım fırsatı olarak değerlendirildiği görülüyor."
+psychological_impact,"Psikolojik tarafta belirsizlik, temkin, fırsat arayışı ve güvensizlik aynı anda öne çıkıyor. Bu tablo, yatırımcıların yalnızca fiyat hareketine değil; yorumculara, uzmanlara ve piyasa anlatılarına karşı da dikkatli davrandığını gösteriyor."
+top_themes,"güvensizlik, panik, FOMO, umut, korku, fiyat dalgalanması"
+dominant_psychology,"korku, güvensizlik, umut, panik, sabır, optimism"
+behavioral_findings,"Bekleme eğilimi, dalgalı dönemlerde daha görünür hale geliyor., Düşüş dönemleri fırsat arayışı dilini artırıyor., Yükseliş dönemlerinde kaçırma korkusu ve acele karar baskısı hissediliyor., Karar dili genellikle kesinlikten uzak, soru soran ve teyit arayan bir yapıda kuruluyor."
+market_narrative,"Genel anlatı, kısa vadede oynaklık beklentisi ile uzun vadede güvenli liman arayışının birlikte var olduğuna işaret ediyor. Yorumlarda ani düşüşler panik kadar fırsat dili de üretirken, yükselişler ise kaçırma korkusu ve gecikmiş alım endişesi yaratabiliyor."
+google_trends_interpretation,"Google Trends verileri, altınla ilişkili arama ilgisinin dönemsel sıçramalar gösterdiğini ortaya koyuyor. Son ölçümlerde ilgi düzeyleri {'altın': 79, 'gram altın': 23, 'ons altın': 1} olarak görünürken, tepe noktalar {'altın': 100, 'gram altın': 30, 'ons altın': 2} seviyelerine ulaşmış. Yükselen aramalar içinde öne çıkan sorgular: gram altın ne kadar 2026, gram altın ne kadar 2026, gram altın 2026, brent petrol, harem altın piyasaya. Bu durum, fiyat dalgalanmasının yalnızca yorum dilini değil, bilgi arama davranışını da tetiklediğini düşündürüyor."
+key_findings,"Yorumlarda en baskın duygu tek yönlü panik değil; belirsizlik ve temkinli değerlendirme oldu., Fiyat düşüşleri bazı kullanıcılar için risk sinyali, bazıları için ise alım fırsatı olarak yorumlandı., Yükseliş dönemlerinde kaçırma korkusu ve geç kalmışlık hissi belirginleşti., Uzman yorumlarına referans verilse de tam güven yerine karşılaştırmalı şüphe dikkat çekti., Google Trends verisi, piyasa oynaklığı arttıkça arama ilgisinin de yükseldiğini gösterdi."
+methodological_note,"Bu rapor, toplam 210 chunk analizinden türetildi. YouTube yorumları yerel LLM desteğiyle parçalara ayrılarak analiz edildi; ardından sonuçlar Python ile birleştirilerek davranışsal finans odağında yorumlandı. Google Trends verileri bağlamsal destek için kullanıldı. Bulgular yatırım tavsiyesi değil, kullanıcı söylemine dayalı davranışsal gözlemdir."
+linkedin_post,"Altın fiyatlarındaki dalgalanmanın yatırımcı psikolojisine etkisini görmek için YouTube yorumları ve Google Trends verilerini birlikte analiz ettim.
+
+Bu çalışmada dikkatimi çeken en önemli nokta, yorumların yalnızca olumlu ya da olumsuz ikiye ayrılmaması oldu. Bunun yerine belirsizlik, temkin, fırsat arayışı ve güvensizlik aynı anda öne çıktı.
+
+Öne çıkan içgörüler:
+• Dalgalı dönemlerde bekleme eğilimi güçleniyor.
+• Fiyat düşüşleri bazı kullanıcılar tarafından risk, bazıları tarafından alım fırsatı olarak görülüyor.
+• Yükseliş dönemleri kaçırma korkusunu artırıyor.
+• Arama ilgisi yükseldikçe yorum dili de daha yoğun ve daha hassas hale geliyor.
+
+Bu çalışma bana şunu gösterdi: finansal piyasalarda sadece fiyatı değil, insanların o fiyatı nasıl konuştuğunu da analiz etmek gerekiyor.
+
+#DataAnalysis #NLP #LLM #BehavioralFinance #GoogleTrends #YouTubeAPI #Python #Fintech"
+sentiment_summary,"{""mixed"": 85, ""negative"": 88, ""neutral"": 11, ""positive"": 26}"
+sample_buy_signals,"25%, {% zayıf %}, zayıf, zayıf, zayıf, high, zayıf, zayıf"
+sample_sell_signals,"30%, {% yüksek %}, yüksek, yüksek, yüksek, medium, yüksek, yüksek"
+sample_hold_signals,"45%, {% orta %}, ortalık, ortalık, ortalık, low, ortalık, ortalık"
+sample_drop_reactions,"negative reaction, fear of missing out, {% zayıf tepki %}, yüksek tepki, negatif tepki, uygun fırçası, neutral, negatif tepki, negatif tepki"
+sample_rise_reactions,"positive reaction, optimism, {% yüksek tepki %}, zayıf tepki, pozitif tepki, negatif tepki, positive, pozitif tepki, nefret edici tepki"
+top_decision_language,"karar dili yok, kararlı, sıkıntı, hesitant, sabırlı, cautious"
