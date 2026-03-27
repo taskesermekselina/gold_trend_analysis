@@ -6,10 +6,6 @@ Bu çalışma, sadece fiyat grafiklerine değil, **insanların bu fiyat hareketl
 
 ---
 
-![Project Banner](banner.png)
-
----
-
 ## 📌 Proje Özeti
 
 Finansal piyasalarda asıl veri sadece rakamlar değildir; **insanların o rakamları nasıl algıladığıdır.** Bu projede, doğal dil işleme (NLP) ve davranışsal finans prensipleri kullanılarak altın yatırımcısının nabzı tutulmuştur.
@@ -70,7 +66,7 @@ Piyasa oynaklığı arttıkça sadece işlem hacmi değil, **arama ve araştırm
 
 ## 👤 Hazırlayan
 **Mekselina Taşkeser**
-*Veri Analizi & Davranışsal Finans Meraklısı*
+
 
 ---
 
